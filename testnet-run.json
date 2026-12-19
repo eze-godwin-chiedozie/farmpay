@@ -1,0 +1,38 @@
+{
+  "cooperative": "Lagos Poultry Cooperative",
+  "members": 3,
+  "orders": [
+    {
+      "id": 5,
+      "title": "50 bags layer feed",
+      "supplier": "AgroFeed Supplies",
+      "target_xlm": "300",
+      "raised_xlm": "300",
+      "progress_pct": 100.0,
+      "status": "released",
+      "release_tx_hash": "af38967f868d497669ea32fe706112d05c2f18eb3de71aa9408e58b66b6eef81"
+    }
+  ],
+  "goals": [
+    {
+      "id": 4,
+      "member_id": 1,
+      "title": "200 day-old chicks",
+      "target_xlm": "500",
+      "saved_xlm": "120",
+      "progress_pct": 24.0
+    }
+  ],
+  "testnet": {
+    "escrow_address": "GASPHXJUYCLD3FJDSVX3BF2F3CB2QZDX5E3FUYMDCVPYMZ7X4CW447R5",
+    "supplier_address": "GDTCRW5XV2SJ3G7LHVWOMKIFKPMJLLT77T45UW2F2URE6LU2FGA623L7",
+    "supplier_balance_xlm": "10300.0000000",
+    "tx_hashes": {
+      "contribution_eze": "a48f876147f128ae7784ceee07083508b3c67d1d876aba87e7c64b1e9d10f0e6",
+      "contribution_ada": "af3e10574090407d7b187a1f2e0d555c7bfd9a2e133c8043575a273d09a66b1c",
+      "contribution_musa": "1b5fdc1230e26e2f41a76787a29b07eb198d03aac21f11d58da19f7f85092ec5",
+      "release_to_supplier": "af38967f868d497669ea32fe706112d05c2f18eb3de71aa9408e58b66b6eef81"
+    },
+    "explorer": "https://stellar.expert/explorer/testnet/tx/"
+  }
+}
